@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频 · 郑冰洋 / 小异</title>
+<meta name="description" content="郑冰洋（小异）的作品集：财经商业视频文稿、短剧与游戏策划。">
+
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111;text-decoration:none}a:hover{color:#666666}
+</style>
+<style>
+.aq-enter { position: absolute; inset: 0; background: #97ccf5; pointer-events: none; z-index: 50; opacity: 0 }
+.aq-card { transition: translate .3s cubic-bezier(.2,.8,.2,1) }
+.aq-card:hover { translate: 0 -6px }
+.aq-card img { transition: transform .35s cubic-bezier(.2,.8,.2,1) }
+.aq-card:hover img { transform: scale(1.04) }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes aqEnter { 0% { opacity: 1 } 100% { opacity: 0 } }
+.aq-enter { animation: aqEnter .9s cubic-bezier(.4,0,.2,1) both }
+}
+</style>
+
+<style>
+@media (max-width: 760px) {
+body > div:first-of-type { padding: 18px 16px 40px !important; gap: 28px !important }
+nav { font-size: 12px !important }
+nav > div:last-child { gap: 14px !important }
+nav > div:last-child > a:nth-child(2) { display: none }
+h1 { font-size: 34px !important; line-height: 1.3 !important }
+article h1 { font-size: 26px !important }
+aside { max-width: none !important; flex-basis: 100% !important }
+article { flex-basis: 100% !important }
+section h2 { font-size: 22px !important }
+}
+</style>
+<style>
+body { background: #fbfaf7 !important }
+.pg-root, body > div:first-of-type { background: transparent !important }
+.bub { position: fixed; right: 6vw; bottom: 0; width: 90px; height: 72vh; pointer-events: none; z-index: 1 }
+.bub i { position: absolute; bottom: -24px; border-radius: 50%; border: 1.2px solid rgba(90,160,220,.38); background: radial-gradient(circle at 32% 30%, rgba(255,255,255,.95), rgba(205,230,250,.3) 55%, rgba(205,230,250,0) 72%); opacity: 0 }
+.bub i:nth-child(1) { left: 8px; width: 14px; height: 14px }
+.bub i:nth-child(2) { left: 40px; width: 8px; height: 8px }
+.bub i:nth-child(3) { left: 62px; width: 11px; height: 11px }
+.bub i:nth-child(4) { left: 24px; width: 6px; height: 6px }
+.bub i:nth-child(5) { left: 52px; width: 16px; height: 16px }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes bubRise { 0% { transform: translate(0, 0); opacity: 0 } 12% { opacity: .9 } 50% { transform: translate(10px, -36vh) } 100% { transform: translate(-4px, -72vh); opacity: 0 } }
+.bub i:nth-child(1) { animation: bubRise 17s linear 0s infinite }
+.bub i:nth-child(2) { animation: bubRise 13s linear 4s infinite }
+.bub i:nth-child(3) { animation: bubRise 19s linear 8s infinite }
+.bub i:nth-child(4) { animation: bubRise 11s linear 2s infinite }
+.bub i:nth-child(5) { animation: bubRise 23s linear 11s infinite }
+}
+@media (max-width: 760px) { .bub { right: 2vw; height: 60vh } }
+</style>
+<style>
+.deco { position: absolute; top: 0; right: 0; width: 46%; height: 340px; pointer-events: none; z-index: 0; overflow: hidden }
+.deco .rays { position: absolute; inset: -40px 0 0 0; background: repeating-linear-gradient(105deg, rgba(110,175,235,0) 0px, rgba(110,175,235,.10) 36px, rgba(110,175,235,0) 90px, rgba(110,175,235,0) 200px); -webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 0%, #000 0%, rgba(0,0,0,.45) 45%, transparent 78%); mask-image: radial-gradient(ellipse 100% 100% at 100% 0%, #000 0%, rgba(0,0,0,.45) 45%, transparent 78%) }
+.deco .fishes { position: absolute; left: 30%; top: 92px; width: 120px; height: 40px }
+.deco .fishes svg { position: absolute; fill: #5f9fd6 }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes decoSwim { 0%, 100% { translate: 0 0 } 50% { translate: -26px 4px } }
+@keyframes decoRay { 0%, 100% { opacity: .75 } 50% { opacity: 1 } }
+.deco .fishes { animation: decoSwim 11s ease-in-out infinite }
+.deco .rays { animation: decoRay 9s ease-in-out infinite }
+}
+@media (max-width: 760px) { .deco { width: 70%; height: 220px } .deco .fishes { top: 70px; left: 20% } }
+</style>
+<style>
+.weeds { position: fixed; left: 3vw; bottom: 0; width: 120px; height: 150px; pointer-events: none; z-index: 1 }
+.weeds svg.w { position: absolute; bottom: 0; transform-origin: 50% 100% }
+.weeds .stone { position: absolute; bottom: 4px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, #ffffff, #e3eef8 60%, #cfe0ef); box-shadow: 0 3px 5px rgba(60,110,160,.12) }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes weedSway { 0%, 100% { rotate: -3deg } 50% { rotate: 3deg } }
+.weeds svg.w:nth-of-type(1) { animation: weedSway 6s ease-in-out infinite }
+.weeds svg.w:nth-of-type(2) { animation: weedSway 7.5s ease-in-out -2s infinite }
+}
+@media (max-width: 760px) { .weeds { left: 1vw; transform: scale(.75); transform-origin: 0 100% } }
+</style>
+<style>
+.pg-root, .wrap, body > div:first-of-type { max-width: 1440px; margin-left: auto !important; margin-right: auto !important }
+</style>
+<style>
+.vt-bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid #111111; padding-bottom: 14px; margin-bottom: -20px }
+.vt-tabs { display: flex; gap: 8px }
+.vt-tabs button { font: inherit; font-size: 15px; letter-spacing: 1px; background: transparent; border: 1px solid #d8d6d0; color: #666666; border-radius: 999px; padding: 8px 24px; cursor: pointer; transition: all .2s }
+.vt-tabs button:hover { border-color: #111111; color: #111111 }
+.vt-tabs button.on { background: #111111; border-color: #111111; color: #ffffff }
+.vt-meta { font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 3px; color: #999999 }
+.vt-tabs button { white-space: nowrap }
+@media (max-width: 760px) { .vt-tabs { gap: 6px } .vt-tabs button { padding: 7px 14px; font-size: 14px } }
+</style>
+<script>try{if(sessionStorage.getItem('aqDive')){sessionStorage.removeItem('aqDive');document.documentElement.classList.add('aq-surface');}}catch(e){}</script>
+<style id="surface-enter">
+html:not(.aq-surface) .aq-enter { display: none !important }
+.aq-enter { position: fixed !important; inset: 0 !important; z-index: 60 !important; pointer-events: none; background: linear-gradient(180deg, rgba(151,204,245,.94), rgba(190,224,249,.9)) !important; -webkit-backdrop-filter: blur(22px); backdrop-filter: blur(22px); animation: none !important; opacity: 0 }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes surfaceUp { 0% { opacity: 1; -webkit-backdrop-filter: blur(22px); backdrop-filter: blur(22px) } 70% { opacity: .9 } 100% { opacity: 0; -webkit-backdrop-filter: blur(0px); backdrop-filter: blur(0px) } }
+.aq-enter { animation: surfaceUp .95s cubic-bezier(.45,0,.2,1) .05s both !important }
+}
+</style>
+<style id="vt-mobile">
+@media (max-width:760px){
+.vt-bar{position:sticky;top:50px;z-index:30;margin:0 -16px -12px!important;padding:10px 16px 10px!important;background:rgba(251,250,247,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid #111!important;flex-wrap:nowrap!important}
+.vt-meta{letter-spacing:1.5px!important;font-size:11px!important;white-space:nowrap}
+#sec-bili > div[style*="grid"],#sec-yt > div[style*="grid"]{display:flex!important;flex-direction:column;gap:0!important}
+#sec-bili .aq-card,#sec-yt .aq-card{translate:none!important}
+#sec-bili .aq-card:not(:first-child),#sec-yt .aq-card:not(:first-child){display:grid!important;grid-template-columns:40% 1fr;grid-template-rows:1fr auto;column-gap:12px;row-gap:6px;padding:14px 0;border-bottom:1px solid #eeebe4}
+#sec-bili .aq-card:not(:first-child) > div:first-child,#sec-yt .aq-card:not(:first-child) > div:first-child{grid-row:1 / span 2;border-radius:8px!important;align-self:start}
+#sec-bili .aq-card:not(:first-child) > div:first-child img,#sec-yt .aq-card:not(:first-child) > div:first-child img{transform:none!important}
+#sec-bili .aq-card:not(:first-child) > div:first-child > span:first-of-type,#sec-yt .aq-card:not(:first-child) > div:first-child > span:first-of-type{left:5px!important;top:5px!important;transform:scale(.85);transform-origin:0 0}
+#sec-bili .aq-card:not(:first-child) > div:first-child > span:last-of-type,#sec-yt .aq-card:not(:first-child) > div:first-child > span:last-of-type{right:5px!important;bottom:5px!important;font-size:10px!important}
+#sec-bili .aq-card:not(:first-child) > div:nth-child(2),#sec-yt .aq-card:not(:first-child) > div:nth-child(2){font-size:14px!important;line-height:1.5!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#sec-bili .aq-card:not(:first-child) > div:nth-child(3),#sec-yt .aq-card:not(:first-child) > div:nth-child(3){border-top:0!important;padding-top:0!important;font-size:11px!important;align-self:end}
+#sec-bili .aq-card:not(:first-child) > div:nth-child(3) > span:last-child,#sec-yt .aq-card:not(:first-child) > div:nth-child(3) > span:last-child{display:none}
+#sec-bili .aq-card:first-child,#sec-yt .aq-card:first-child{padding-bottom:18px;border-bottom:1px solid #eeebe4;gap:10px!important}
+#sec-dy > div[style*="grid"]{grid-template-columns:1fr 1fr!important;gap:22px 12px!important}
+#sec-dy .aq-card{gap:8px!important;translate:none!important}
+#sec-dy .aq-card > div:first-child{border-radius:10px!important}
+#sec-dy .aq-card > div:first-child > span:first-of-type{left:6px!important;top:6px!important;transform:scale(.85);transform-origin:0 0}
+#sec-dy .aq-card > div:nth-child(2){font-size:13px!important;line-height:1.5!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#sec-dy .aq-card > div:nth-child(3){padding-top:6px!important;font-size:11px!important}
+#sec-dy .aq-card > div:nth-child(3) > span:last-child{display:none}
+section[id^="sec-"]{gap:0!important;padding-top:6px}
+}
+</style>
+<style id="deco-mobile">
+@media (max-width:760px){
+.weeds{z-index:-1!important;opacity:.45;transform:scale(.6)!important;transform-origin:0 100%!important;left:0!important}
+.bub{z-index:-1!important;opacity:.55}
+.deco{z-index:-1!important;opacity:.7}
+}
+</style>
+<style id="mbar-css">
+.mbar{display:none}
+@media (max-width:760px){
+.mbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:45;height:50px;padding:0 14px;box-sizing:border-box;background:rgba(251,250,247,.86);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .25s;font-family:'Jost','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif}
+.mbar.mb-line{border-bottom-color:#ebe9e3}
+.mbar a{color:#111;text-decoration:none}
+.mb-back{display:flex;align-items:center;gap:4px;font-size:14px;color:#333!important;white-space:nowrap;min-width:64px;height:50px}
+.mb-back svg{width:18px;height:18px;flex:none}
+.mb-title{flex:1;min-width:0;text-align:center;font-size:15px;font-weight:500;letter-spacing:.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s}
+.mbar.mb-t .mb-title{opacity:1;transform:none}
+.mb-home{text-align:right;font-weight:500;font-size:17px;letter-spacing:1.2px}
+.mb-list{flex:none;display:flex;align-items:center;justify-content:center;width:34px;height:34px;margin-right:2px;border:1px solid #dcdad3;border-radius:50%;background:transparent;color:#333;padding:0;cursor:pointer}
+.mb-list svg{width:16px;height:16px}
+.mb-prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:#5ea8e6;display:none}
+html.mb-progress .mb-prog{display:block}
+nav{display:none!important}
+body > div:first-of-type{min-height:calc(100vh - 50px)!important;min-height:calc(100dvh - 50px)!important}
+}
+</style>
+<style id="m-type">
+@media (max-width:760px){
+.m-eb{font-family:'Jost','PingFang SC',sans-serif!important;font-size:11px!important;letter-spacing:3px!important;color:#9a9a9a!important;line-height:1.4!important}
+.m-h1{font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif!important;font-size:28px!important;font-weight:300!important;letter-spacing:1px!important;line-height:1.3!important;margin:8px 0 0!important;color:#111!important}
+.m-h1.lat{font-family:'Jost','PingFang SC',sans-serif!important;letter-spacing:.5px!important}
+.m-sub{font-size:14px!important;line-height:1.7!important;color:#777!important;margin-top:8px!important;letter-spacing:.3px!important}
+body > div:first-of-type{padding-top:16px!important}
+.sc-mhead,.head,.about{padding-top:0!important}
+}
+</style>
+</head>
+<body>
+<header class="mbar"><a class="mb-back" href="finance.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>返回展区</span></a><span class="mb-title">视频</span><button type="button" class="mb-list" data-listmode aria-label="列表模式"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r=".6" fill="currentColor"/><circle cx="4" cy="12" r=".6" fill="currentColor"/><circle cx="4" cy="18" r=".6" fill="currentColor"/></svg></button><a class="mb-home" href="index.html">xiaoyi</a><i class="mb-prog"></i></header>
+
+<div style="width: 100%; min-height: 1200px; box-sizing: border-box; background: #ffffff; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; color: #111111; padding: 32px 120px 64px; display: flex; flex-direction: column; gap: 48px; position: relative">
+<div class="aq-enter"></div>
+<div class="bub" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="weeds" aria-hidden="true"><svg class="w" viewBox="0 0 60 140" width="44" height="104" style="left: 6px" fill="none" stroke="#7fb4e0" stroke-linecap="round"><path d="M22 140 C 16 110 30 92 22 66 C 16 46 26 30 22 8" stroke-opacity=".55" stroke-width="2.6"></path><path d="M30 140 C 36 116 26 98 34 76 C 40 58 32 44 38 26" stroke-opacity=".42" stroke-width="2.2"></path><path d="M14 140 C 10 124 18 112 12 96" stroke-opacity=".32" stroke-width="1.8"></path></svg><svg class="w" viewBox="0 0 60 140" width="34" height="80" style="left: 44px; transform: scaleX(-1)" fill="none" stroke="#7fb4e0" stroke-linecap="round"><path d="M22 140 C 16 110 30 92 22 66 C 16 46 26 30 22 8" stroke-opacity=".55" stroke-width="2.6"></path><path d="M30 140 C 36 116 26 98 34 76 C 40 58 32 44 38 26" stroke-opacity=".42" stroke-width="2.2"></path><path d="M14 140 C 10 124 18 112 12 96" stroke-opacity=".32" stroke-width="1.8"></path></svg><span class="stone" style="left: 30px; width: 26px; height: 12px"></span><span class="stone" style="left: 58px; width: 16px; height: 8px"></span><span class="stone" style="left: 76px; width: 10px; height: 5px"></span></div>
+<div class="deco" aria-hidden="true"><div class="rays"></div><div class="fishes"><svg viewBox="-8 -1 36 14" width="22" style="left: 0px; top: 10px; opacity: 0.32; transform: scaleX(-1)"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg><svg viewBox="-8 -1 36 14" width="16" style="left: 30px; top: 2px; opacity: 0.26; transform: scaleX(-1)"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg><svg viewBox="-8 -1 36 14" width="14" style="left: 40px; top: 20px; opacity: 0.22; transform: scaleX(-1)"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg></div></div>
+<nav style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 13px">
+<div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<a href="index.html" style="display: flex; align-items: baseline; gap: 10px"><span style="font-family: 'Jost', sans-serif; font-weight: 500; font-size: 22px; letter-spacing: 1.5px">xiaoyi</span><span style="font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 4px">作品集</span></a>
+<span style="color: #bbbbbb">/</span>
+<a href="finance.html" style="color: #888888">展区 02 · 财经商业内容</a><span style="color: #bbbbbb">/</span><span style="color: #888888">视频</span>
+</div>
+<div style="display: flex; gap: 32px; align-items: center; letter-spacing: .5px">
+<a href="finance.html">← 回到展区</a>
+
+<a href="#" data-listmode class="lm-btn"><svg class="lm-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg><span>列表模式</span></a>
+</div>
+</nav>
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding-top: 0px">
+<div>
+<div class="m-eb" style="font-size: 12px; letter-spacing: 3px; color: #999999">VIDEOS</div>
+<h1 class="m-h1" style="margin: 14px 0 0; font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 300; font-size: 56px; letter-spacing: 2px">视频</h1>
+<p class="m-sub" style="margin: 14px 0 0; font-size: 14px; color: #777777; letter-spacing: .5px"><span class="vt-note" data-k="sec-bili sec-yt">数据截至 2026 年 11 月 11 日，每周自动更新</span><span class="vt-note" data-k="sec-dy" style="display: none">抖音数据暂不支持自动更新，截至 2026 年 12 月 1 日</span></p>
+</div>
+</div>
+<div class="vt-bar">
+<div class="vt-tabs" role="tablist"><button type="button" class="on" data-f="sec-bili">B站</button><button type="button" data-f="sec-yt">YouTube</button><button type="button" data-f="sec-dy">抖音</button></div>
+<span class="vt-meta" data-k="sec-bili">BILIBILI · 8 期</span><span class="vt-meta" data-k="sec-yt" style="display: none">YOUTUBE · 12 期</span><span class="vt-meta" data-k="sec-dy" style="display: none">DOUYIN · 9 期</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 80px">
+<section id="sec-bili" style="display: flex; flex-direction: column; gap: 28px">
+<div class="vt-old" style="display: none">
+<h2 style="margin: 0; font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 400; font-size: 26px; letter-spacing: 2px">B站</h2>
+<span style="font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 3px; color: #999999">BILIBILI · 8 期</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 48px 36px">
+<a href="https://www.bilibili.com/video/BV1ArNb6iEmJ/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-newretail.webp" alt="新零售折腾十年，到头来才发现：消费者根本不要新零售，只要便宜" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #111111; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">置顶 · 播放最高</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">21:50</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">新零售折腾十年，到头来才发现：消费者根本不要新零售，只要便宜</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 92.4万 · 弹幕 1801 · 7月14日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+<a href="https://www.bilibili.com/video/BV1hEy6ztEBf/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-ds.webp" alt="五次发布撞车，死磕两年，DeepSeek 与 Kimi，谁才是中国 AI 最后的赢家？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #3f8fd3; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">新上线</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">16:33</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">五次发布撞车，死磕两年，DeepSeek 与 Kimi，谁才是中国 AI 最后的赢家？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 25.3万 · 11月25日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+<a href="https://www.bilibili.com/video/BV1k9so6fEMY/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-ktv.webp" alt="假酒、陪侍、停业整顿，深扒商务KTV：这门生意是怎么塌的？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #ffffff; color: #333333; border-radius: 999px; padding: 3px 10px; font-size: 11px">充电专享</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">14:13</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">假酒、陪侍、停业整顿，深扒商务KTV：这门生意是怎么塌的？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 4万 · 弹幕 0 · 10月29日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+<a href="https://www.bilibili.com/video/BV1iAem6LEcB/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-tie.webp" alt="一只铁盒子干翻半个世界：港口易主、百万人失业，全球化怎么被“装”出来的？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">15:49</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">一只铁盒子干翻半个世界：港口易主、百万人失业，全球化怎么被“装”出来的？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 24.9万 · 弹幕 131 · 9月19日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+<a href="https://www.bilibili.com/video/BV1RGub6FEYt/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-aifin.webp" alt="从三份年报到研究交付，AI工具怎么帮你做金融研究？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">09:44</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">从三份年报到研究交付，AI工具怎么帮你做金融研究？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 36.8万 · 弹幕 16 · 8月8日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+<a href="https://www.bilibili.com/video/BV1npgf6ZE3C/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-aiglass.webp" alt="巨头扎堆、一年40款，AI眼镜到底是真需求还是智商税？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">16:47</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">巨头扎堆、一年40款，AI眼镜到底是真需求还是智商税？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 15.1万 · 弹幕 120 · 7月27日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+<a href="https://www.bilibili.com/video/BV1x7Km6ZE2t/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-kdx.webp" alt="122亿凭空消失！瑞华会计所，是怎么被康得新“反向爆破”的？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #ffffff; color: #333333; border-radius: 999px; padding: 3px 10px; font-size: 11px">充电专享</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">21:29</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">122亿凭空消失！瑞华会计所，是怎么被康得新“反向爆破”的？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 5.3万 · 弹幕 1 · 7月20日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+<a href="https://www.bilibili.com/video/BV18e1azuEeV/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/bili-401k.webp" alt="美国是如何把全民养老变成一门金融生意的？401(k)背后的利益博弈" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #3f8fd3; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">新上线</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">16:51</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">美国是如何把全民养老变成一门金融生意的？401(k)背后的利益博弈</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 1.5万 · 12月1日</span><span style="color: #111111">去B站看 ↗</span>
+</div>
+</a>
+</div>
+</section>
+<section id="sec-yt" style="display: none; flex-direction: column; gap: 28px">
+<div class="vt-old" style="display: none">
+<h2 style="margin: 0; font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 400; font-size: 26px; letter-spacing: 2px">YouTube</h2>
+<span style="font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 3px; color: #999999">YOUTUBE · 12 期</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 48px 36px">
+<a href="https://www.youtube.com/watch?v=bSF98toNC5Y" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-newretail.webp" alt="新零售折腾十年，到头来才发现：消费者根本不要新零售，只要便宜" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #111111; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">置顶</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">21:50</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">新零售折腾十年，到头来才发现：消费者根本不要新零售，只要便宜</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 5.6万 · 7月14日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=aYrEfzgYPpg" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-kr.webp" alt="三星掌门人入狱，韩国总统却亲自赦免，一个国家为何沦为财阀的人质？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #3f8fd3; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">新上线</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">16:21</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">三星掌门人入狱，韩国总统却亲自赦免，一个国家为何沦为财阀的人质？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 2.7万 · 11月24日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+
+<a href="https://www.youtube.com/watch?v=DjTxcHjnVEk" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-ds.webp" alt="五次发布撞车，死磕两年，DeepSeek 与 Kimi，谁才是中国 AI 最后的赢家？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #3f8fd3; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">新上线</span></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">16:33</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">五次发布撞车，死磕两年，DeepSeek 与 Kimi，谁才是中国 AI 最后的赢家？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 4.8万 · 11月21日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=6346pojpFMQ" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-bs.webp" alt="留学神话破灭？雅思背后的百亿巨头暴跌95%，黑石为何趁火打劫？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">17:10</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">留学神话破灭？雅思背后的百亿巨头暴跌95%，黑石为何趁火打劫？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 5.6万 · 11月17日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=W0D6By5atNg" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-logo.webp" alt="为什么这么多AI公司的Logo都像“屁眼”？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">4:23</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">为什么这么多AI公司的Logo都像“屁眼”？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 2万 · 10月7日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=IGMO7zshTKQ" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-pee.webp" alt="被嫌弃两千年的“液体黄金”：尿如何交税、造火药、救人命？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">4:43</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">被嫌弃两千年的“液体黄金”：尿如何交税、造火药、救人命？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 7520 · 10月1日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=csd7PcJv72U" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-tie.webp" alt="一只铁箱如何改变世界？成本暴降97%，中国制造由此崛起" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">15:49</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">一只铁箱如何改变世界？成本暴降97%，中国制造由此崛起</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 6.4万 · 9月28日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=3OWvFGeF_d0" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-musk.webp" alt="一天赚出一个巴菲特：马斯克的1.3万亿，是人类的财富奇迹，还是史上最大泡沫？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">16:41</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">一天赚出一个巴菲特：马斯克的1.3万亿，是人类的财富奇迹，还是史上最大泡沫？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 3.9万 · 9月17日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=f6qju4_Z0FA" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-aitax.webp" alt="别再为“AI”交智商税：5种割韭菜套路，正在掏空你的钱包" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">10:57</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">别再为“AI”交智商税：5种割韭菜套路，正在掏空你的钱包</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 8922 · 8月3日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=Spbh-QnSKZ8" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-aiglass.webp" alt="巨头扎堆、一年40款，AI眼镜到底是真需求还是智商税？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">16:47</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">巨头扎堆、一年40款，AI眼镜到底是真需求还是智商税？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 1.5万 · 7月27日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=LdboPaDgro0" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-ice.webp" alt="零下20°C也要喝冰美式：韩国年轻人到底在反抗什么？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">4:14</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">零下20°C也要喝冰美式：韩国年轻人到底在反抗什么？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 9632 · 7月23日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a>
+
+<a href="https://www.youtube.com/watch?v=7LB4WmHOeS0" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/yt-hair.webp" alt="你剪掉的头发去哪了？揭秘许昌百亿“黑金”江湖" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"></span>
+<span style="position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.6); color: #ffffff; border-radius: 4px; padding: 2px 6px; font-family: 'Jost', sans-serif; font-size: 11px">27:25</span>
+</div>
+<div style="font-size: 16px; font-weight: 500; line-height: 1.55">你剪掉的头发去哪了？揭秘许昌百亿“黑金”江湖</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee">
+<span>播放 1.6万 · 7月30日</span><span style="color: #111111">去 YouTube 看 ↗</span>
+</div>
+</a></div>
+</section>
+<section id="sec-dy" style="display: none; flex-direction: column; gap: 28px">
+<div class="vt-old" style="display: none">
+<h2 style="margin: 0; font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 400; font-size: 26px; letter-spacing: 2px">抖音</h2>
+<span style="font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 3px; color: #999999">DOUYIN · 9 期</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 48px 28px">
+<a href="https://v.douyin.com/G-FpEyT9bF0/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-newretail.webp" alt="阿里烧几千亿搞新零售，拼多多躺着就赢了：这十年到底谁看懂了零售？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #111111; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">置顶 · 点赞最高</span></span>
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">阿里烧几千亿搞新零售，拼多多躺着就赢了：这十年到底谁看懂了零售？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 8880</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+<a href="https://v.douyin.com/LdSBGXJbTNY/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-ds.webp" alt="五次发布撞车，DeepSeek 与 Kimi，谁才是赢家？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 12px; top: 12px; display: flex; gap: 6px"><span style="background: #3f8fd3; color: #ffffff; border-radius: 999px; padding: 3px 10px; font-size: 11px">新上线</span></span>
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">五次发布撞车，DeepSeek 与 Kimi，谁才是赢家？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 4110</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+<a href="https://v.douyin.com/7b6NAOEpOZ0/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-container.webp" alt="一只铁盒子干翻半个世界，百万人失业，全球化是怎么被装出来的" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">一只铁盒子干翻半个世界，百万人失业，全球化是怎么被装出来的</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 5013</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+<a href="https://v.douyin.com/jKKNz5o3BFE/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-milktea.webp" alt="如果你是奶茶店老板，亏本也要参加9块9吗？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">如果你是奶茶店老板，亏本也要参加9块9吗？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 1795</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+<a href="https://v.douyin.com/GUWPSI8DrlE/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-musk.webp" alt="马斯克暴赚1.3万亿，财富奇迹还是世纪泡沫？" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">马斯克暴赚1.3万亿，财富奇迹还是世纪泡沫？</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 4469</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+<a href="https://v.douyin.com/rT-9iUj5f2s/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-aiwrap.webp" alt="套壳AI在以五种方式割你" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">套壳AI在以五种方式割你</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 1134</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+<a href="https://v.douyin.com/YRi36fJMJW0/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-birth.webp" alt="500年儒家，换来全球最低生育率" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">500年儒家，换来全球最低生育率</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 3549</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+<a href="https://v.douyin.com/9s_MSR304D8/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-glasses.webp" alt="百镜大战，抢的是AI入口" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">百镜大战，抢的是AI入口</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 4847</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a>
+
+<a href="https://v.douyin.com/yLzDxw9KfXc/" target="_blank" rel="noopener" class="aq-card" style="display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; background: #f4f4f4; position: relative">
+<img src="assets/dy-hair.webp" alt="被你剪掉的头发，正在统治世界" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+<div style="font-size: 15px; font-weight: 500; line-height: 1.55">被你剪掉的头发，正在统治世界</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; font-family: 'Jost', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-size: 12px; color: #999999; padding-top: 12px; border-top: 1px solid #eeeeee; margin-top: auto">
+<span>点赞 4342</span><span style="color: #111111">去抖音看 ↗</span>
+</div>
+</a></div>
+</section>
+</div>
+</div>
+</div>
+
+
+<script>
+(function(){var t=document.querySelectorAll('.vt-tabs button');t.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');var vb=document.querySelector('.vt-bar');if(vb&&matchMedia('(max-width:760px)').matches&&vb.getBoundingClientRect().top<=51){var ph=document.createElement('i');vb.parentNode.insertBefore(ph,vb);var y=ph.getBoundingClientRect().top+scrollY-50;ph.remove();setTimeout(function(){scrollTo(0,y)},0);}
+t.forEach(function(x){x.classList.toggle('on',x===b);var sec=document.getElementById(x.getAttribute('data-f'));if(sec)sec.style.display=(x===b)?'flex':'none';});
+document.querySelectorAll('.vt-meta').forEach(function(m){m.style.display=m.getAttribute('data-k')===f?'':'none'});document.querySelectorAll('.vt-note').forEach(function(m){m.style.display=m.getAttribute('data-k').split(' ').indexOf(f)>-1?'':'none'});});});
+var h=location.hash.slice(1);if(h){t.forEach(function(b){if(b.getAttribute('data-f')===h)b.click();});}})();
+</script>
+<script id="surface-wave">
+(function(){var el=document.querySelector('.aq-enter'); if(!el||!document.documentElement.classList.contains('aq-surface')) return;
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+var T=950, t0=null, N=48;
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function frame(ts){ if(t0===null) t0=ts; var t=Math.min(1,(ts-t0-50)/T); if(t<0) t=0;
+ var e=ease(t), amp=(1-t)*2.2+0.6, base=-amp*2+e*(100+amp*4), ph=ts/260, pts=[];
+ for(var i=0;i<=N;i++){ var x=i/N*100; var y=base+amp*Math.sin(x/100*Math.PI*3+ph)+amp*.55*Math.sin(x/100*Math.PI*7-ph*1.6); pts.push(x.toFixed(2)+'% '+Math.max(0,y).toFixed(2)+'%'); }
+ pts.push('100% 100%','0% 100%'); el.style.clipPath='polygon('+pts.join(',')+')'; el.style.webkitClipPath=el.style.clipPath;
+ if(t<1) requestAnimationFrame(frame); else el.style.display='none'; }
+requestAnimationFrame(frame);})();
+</script>
+<script id="mbar-js">
+(function(){var bar=document.querySelector('.mbar');if(!bar)return;var prog=bar.querySelector('.mb-prog'),tk=false;
+function anchor(){var h=document.querySelector('[data-mb-anchor]');if(h&&h.offsetParent!==null)return h;var hs=document.querySelectorAll('h1');for(var i=0;i<hs.length;i++){if(hs[i].offsetParent!==null&&!hs[i].closest('.mbar'))return hs[i];}return null;}
+function upd(){tk=false;var y=window.scrollY||0;bar.classList.toggle('mb-line',y>6);var a=anchor();bar.classList.toggle('mb-t',!a||a.getBoundingClientRect().bottom<56);
+if(document.documentElement.classList.contains('mb-progress')){var d=document.documentElement,max=d.scrollHeight-innerHeight;prog.style.width=(max>0?Math.min(100,y/max*100):0)+'%';}}
+window.mbarUpdate=upd;addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();})();
+</script>
+<script src="assets/js/listmode.js" defer></script>
+<script id="vt-hash">
+(function(){var map={bili:'sec-bili',yt:'sec-yt',dy:'sec-dy'};function go(){var k=location.hash.slice(1),f=map[k];if(!f)return;var b=document.querySelector('.vt-tabs button[data-f="'+f+'"]');if(b)b.click();var bar=document.querySelector('.vt-bar');if(bar)setTimeout(function(){var off=matchMedia('(max-width:760px)').matches?60:20;scrollTo({top:bar.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})},30);}
+addEventListener('hashchange',go);if(location.hash)go();})();
+</script>
+</body>
+</html>

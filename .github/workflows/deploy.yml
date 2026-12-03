@@ -1,0 +1,34 @@
+name: 更新播放量并部署
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 20 * * 1'   # 每周二北京时间 04:17
+  workflow_dispatch: {}      # 也可以在 Actions 页面手动点一次
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: 抓取最新播放量
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 scripts/update_stats.py site
+
+      - name: 部署到 Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 154c9d2b4437643db3cb386de573b1d5
+          command: pages deploy site --project-name=xiaoyi-portfolio --branch=main --commit-dirty=true

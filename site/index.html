@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>郑冰洋 / 小异 · 作品集</title>
+<meta name="description" content="郑冰洋（小异）的作品集：财经商业视频文稿、短剧与游戏策划。">
+
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+body{margin:0;background:#f9f8f5}
+a{color:#123a5c;text-decoration:none}a:hover{color:#0a7fd6}
+</style>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+@keyframes bob { 0%,100% { translate: 0 0 } 50% { translate: 0 -10px } }
+@keyframes bobS { 0%,100% { translate: 0 0 } 50% { translate: 0 -7px } }
+@keyframes sway { 0%,100% { rotate: -2.5deg } 50% { rotate: 2.5deg } }
+@keyframes swayS { 0%,100% { rotate: -1.2deg } 50% { rotate: 1.2deg } }
+@keyframes drift { 0%,100% { margin-left: 0 } 50% { margin-left: 8px } }
+@keyframes shad { 0%,100% { scale: 1; opacity: 1 } 50% { scale: .82; opacity: .6 } }
+@keyframes swimL { 0%,100% { translate: 0 0 } 50% { translate: -22px -5px } }
+@keyframes swimR { 0%,100% { translate: 0 0 } 50% { translate: 16px 4px } }
+@keyframes jelly { 0%,100% { translate: 0 0; scale: 1 1 } 50% { translate: 0 -14px; scale: 1 .94 } }
+@keyframes weed { 0%,100% { rotate: -2.5deg } 50% { rotate: 2.5deg } }
+.aq-fig { animation: bob 5s ease-in-out infinite, sway 7s ease-in-out infinite, drift 9s ease-in-out infinite; transform-origin: 30% 20% }
+.aq-t1 { animation: bob 6s ease-in-out -2s infinite, swayS 8s ease-in-out infinite }
+.aq-sf { animation: shad 5s ease-in-out infinite }
+.aq-s1 { animation: shad 6s ease-in-out -2s infinite }
+.aq-t2 { animation: bob 5.4s ease-in-out -1s infinite, swayS 7.5s ease-in-out -3s infinite }
+.aq-s2 { animation: shad 5.4s ease-in-out -1s infinite }
+.aq-t3 { animation: bob 6.6s ease-in-out -3s infinite, swayS 9s ease-in-out -1s infinite }
+.aq-s3 { animation: shad 6.6s ease-in-out -3s infinite }
+.aq-school { animation: swimL 8s ease-in-out infinite }
+.aq-fishA { animation: swimR 10s ease-in-out -4s infinite }
+.aq-fishB { animation: swimL 11s ease-in-out -6s infinite }
+.aq-jelly { animation: jelly 6s ease-in-out infinite }
+.aq-weed { animation: weed 6s ease-in-out infinite; transform-origin: 50% 100% }
+.aq-weed2 { animation: weed 7s ease-in-out -2s infinite; transform-origin: 50% 100% }
+}
+</style>
+<style>
+.aq-tile { cursor: pointer }
+.aq-tile:hover { z-index: 6 }
+.aq-tile img { transition: transform .35s cubic-bezier(.2,.8,.2,1), filter .35s }
+.aq-tile:hover img { transform: translateY(-8px) scale(1.06) }
+.aq-tag { opacity: 0; translate: 0 8px; pointer-events: none; transition: opacity .25s ease, translate .25s ease; z-index: 7 }
+.aq-tile:hover .aq-tag { opacity: 1; translate: 0 0 }
+.aq-ring { position: absolute; border: 1.5px solid rgba(255,255,255,.95); border-radius: 30%; opacity: 0; pointer-events: none }
+.aq-ripple { position: absolute; width: 24px; height: 24px; margin: -12px 0 0 -12px; border: 1.5px solid rgba(255,255,255,.95); border-radius: 50%; pointer-events: none; opacity: 0 }
+@media (hover: none) { .aq-tag { display: none } }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes ring { 0% { opacity: .85; scale: .92 } 100% { opacity: 0; scale: 1.35 } }
+@keyframes rip { 0% { opacity: .9; scale: .3 } 100% { opacity: 0; scale: 5 } }
+@keyframes rise { from { opacity: 0; translate: 0 36px } to { opacity: 1; translate: 0 0 } }
+.aq-tile:hover .aq-ring { animation: ring 1.4s ease-out infinite }
+.aq-ripple { animation: rip 1s ease-out forwards }
+.aq-tile img { animation-name: rise; animation-duration: .9s; animation-timing-function: cubic-bezier(.2,.8,.2,1); animation-fill-mode: both }
+}
+</style>
+
+<style>
+@media (max-width: 760px) {
+.m-root { height: auto !important; min-height: 100vh; padding: 18px 16px 28px !important; gap: 16px !important }
+.m-nav > div:last-child { gap: 14px !important; font-size: 13px !important }
+.m-nav > div:last-child > a:not(:last-child) { display: none }
+.m-hero { flex-direction: column; align-items: flex-start !important; gap: 8px }
+.m-hero h1 { font-size: 30px !important; letter-spacing: 1px !important; white-space: nowrap }
+.m-hero p { font-size: 15px !important; letter-spacing: 4px !important; text-align: left !important }
+.m-tankwrap { padding: 8px 0 4px !important }
+.m-rim { padding: 10px !important; border-radius: 26px !important }
+#aq-water { min-height: 600px; border-radius: 16px !important }
+.aq-fig { left: 6% !important; top: 3% !important }
+.aq-t3 { left: 60% !important; top: 7% !important }
+.aq-t1 { left: 7% !important; top: 33% !important }
+.aq-t2 { left: 50% !important; top: 55% !important }
+.aq-sf { left: 6% !important; top: 81% !important }
+.aq-s3 { left: 61% !important; top: 74% !important }
+.aq-s1 { left: 8% !important; top: 91% !important }
+.aq-s2 { left: 52% !important; top: 86% !important }
+.m-legend { gap: 8px !important }
+.m-legend > a { padding: 8px 14px !important; font-size: 13px !important }
+}
+</style>
+<style>
+.ct-wrap { position: relative; cursor: pointer; outline: none; padding: 8px 0 }
+.ct-label { color: #123a5c }
+.ct-wrap:hover .ct-label, .ct-wrap:focus-within .ct-label { color: #0a7fd6 }
+.ct-pop { display: none; position: absolute; right: -12px; top: 100%; z-index: 30; min-width: 280px; background: rgba(255,255,255,.96); backdrop-filter: blur(10px); border: 1px solid #d3e3ee; border-radius: 12px; box-shadow: 0 14px 34px rgba(20,90,160,.16); padding: 12px 16px; flex-direction: column; gap: 8px; font-size: 14px; white-space: nowrap }
+.ct-row { display: flex; gap: 12px; align-items: center }
+.ct-pop a { color: #123a5c; flex: 1 }
+.cp { font: inherit; font-size: 12px; border: 1px solid #c3d6e3; background: #ffffff; color: #5d7f97; border-radius: 999px; padding: 3px 12px; cursor: pointer }
+.cp:hover { border-color: #0a7fd6; color: #0a7fd6 }
+.cp.ok { border-color: #0a7fd6; color: #ffffff; background: #0a7fd6 }
+.ct-pop a:hover { color: #0a7fd6 }
+.ct-pop span { font-size: 12px; color: #5d7f97; letter-spacing: 2px }
+.ct-wrap:hover .ct-pop, .ct-wrap:focus-within .ct-pop { display: flex }
+</style>
+<style>
+.aq-cfish { position: absolute; left: 0; top: 0; width: 58px; height: 34px; margin: -17px 0 0 -29px; pointer-events: none; z-index: 8; opacity: 0; transition: opacity .25s; filter: drop-shadow(0 3px 4px rgba(20,80,140,.25)) }
+.aq-cfish .flip { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; transition: transform .35s ease }
+.aq-cfish.on { opacity: 1 }
+#aq-water .aq-tile { cursor: none }
+.aq-cfish .fa { transition: transform .25s ease }
+#aq-water:has(.aq-tile:hover) .aq-cfish .fa { transform: translateY(26px) rotate(-90deg) }
+#aq-water:has(.aq-tile:hover) .aq-cfish .fa path { animation: none }
+@media (prefers-reduced-motion: no-preference) { @keyframes cfWag { 0%,100% { rotate: -4deg } 50% { rotate: 4deg } } @keyframes cfBob { 0%,100% { translate: 0 0 } 50% { translate: 0 -3px } } .aq-cfish.on .fa path { transform-origin: 70% 50%; transform-box: fill-box; animation: cfWag .5s ease-in-out infinite } }
+@media (hover: none) { .aq-cfish { display: none } #aq-water, #aq-water .aq-tile { cursor: auto !important } }
+</style>
+<style>
+.m-rim { position: relative; max-width: 950px !important }
+@media (min-width: 761px) { .m-hero { align-items: center !important } }
+.m-tankwrap { padding-top: 82px !important }
+.aq-sit { position: absolute; right: -20px; top: -98px; z-index: 9; display: block; width: 65px; height: 130px }
+.aq-sit img { width: 65px; height: 130px; display: block; filter: drop-shadow(0 10px 10px rgba(20,60,100,.18)) }
+.aq-sit .sit-pill { position: absolute; right: calc(100% + 6px); top: 70px; background: rgba(255,255,255,.85); border: 1px solid #dfe8ef; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 500; color: #123a5c; white-space: nowrap }
+.aq-sit.aq-tile img { animation: none !important; transform-origin: 50% 80% }
+.aq-sit.aq-tile:hover img { transform: translateY(-4px) !important }
+@media (max-width: 760px) { .m-tankwrap { padding-top: 58px !important } .aq-sit { right: -4px; top: -75px; width: 50px; height: 100px } .aq-sit img { width: 50px; height: 100px } .aq-sit .sit-pill { top: 52px; font-size: 12px; padding: 3px 10px } }
+</style>
+<style>
+body { background-color: #f9f8f5; background-image: linear-gradient(rgba(100,95,85,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(100,95,85,.045) 1px, transparent 1px); background-size: 32px 32px }
+@media (min-width: 761px) {
+.m-root { max-width: 1440px; margin-left: auto !important; margin-right: auto !important; background: transparent !important; height: auto !important; min-height: max(900px, 100vh); padding-bottom: 32px !important }
+.m-tankwrap { flex-grow: 0 !important; height: 520px; margin-top: auto }
+.m-rim { max-width: 918px !important }
+.m-legend { margin-top: 12px; margin-bottom: auto; gap: 14px !important }
+.m-legend > a { font-size: 15px !important; padding: 11px 22px !important; gap: 11px !important }
+.m-legend > a > span:first-child { width: 19px !important; height: 19px !important }
+}
+</style>
+<style>
+/* 水光 caustics */
+.aq-caus { position: absolute; inset: 0; pointer-events: none; overflow: hidden; -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.9) 70%, #000 100%); mask-image: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.9) 70%, #000 100%) }
+.aq-caus i { position: absolute; inset: -20%; background: url(assets/caustics.webp) repeat; opacity: .34 }
+.aq-caus i:nth-child(1) { background-size: 420px 420px }
+.aq-caus i:nth-child(2) { background-size: 300px 300px; opacity: .22; transform: rotate(18deg) }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes causA { from { background-position: 0 0 } to { background-position: 420px 840px } }
+@keyframes causB { from { background-position: 0 0 } to { background-position: -600px 300px } }
+@keyframes causPulse { 0%, 100% { opacity: .30 } 50% { opacity: .44 } }
+.aq-caus i:nth-child(1) { animation: causA 38s linear infinite, causPulse 7s ease-in-out infinite }
+.aq-caus i:nth-child(2) { animation: causB 46s linear infinite }
+}
+/* 划水涟漪 */
+.aq-ripple.soft { width: 18px; height: 18px; margin: -9px 0 0 -9px; border-width: 1px; border-color: rgba(255,255,255,.7) }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes ripSoft { 0% { opacity: .7; scale: .4 } 100% { opacity: 0; scale: 4 } }
+.aq-ripple.soft { animation: ripSoft 1.3s ease-out forwards }
+}
+/* 潜入转场 */
+.aq-dive { position: fixed; inset: 0; z-index: 9999; pointer-events: none; background: radial-gradient(circle at var(--x) var(--y), #cfe8fb 0%, #a9d5f7 35%, #97ccf5 70%); clip-path: circle(0px at var(--x) var(--y)); transition: clip-path .55s cubic-bezier(.65,0,.35,1) }
+.aq-dive.go { clip-path: circle(150% at var(--x) var(--y)) }
+.aq-dive b { position: absolute; bottom: -30px; border-radius: 50%; border: 1.2px solid rgba(255,255,255,.8); background: radial-gradient(circle at 32% 30%, rgba(255,255,255,.9), rgba(255,255,255,.15) 60%, rgba(255,255,255,0) 72%) }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes diveBub { from { transform: translateY(0) } to { transform: translateY(-115vh) } }
+.aq-dive.go b { animation: diveBub .75s cubic-bezier(.3,.1,.3,1) forwards }
+}
+</style>
+<style>
+#aq-ripplebg { position: absolute; inset: 0; background-size: 100% 100%; background-repeat: no-repeat; pointer-events: none }
+.aq-floorlight { position: absolute; left: 0; right: 0; bottom: 0; height: 27.5%; clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%); overflow: hidden; pointer-events: none; perspective: 260px; -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.35), #000 60%); mask-image: linear-gradient(180deg, rgba(0,0,0,.35), #000 60%) }
+.aq-floorlight i { position: absolute; left: -40%; right: -40%; top: -120%; bottom: 0; background: url(assets/floorlight.webp) repeat; background-size: 150px 150px; transform: rotateX(58deg); transform-origin: 50% 100%; opacity: .42 }
+.aq-floorlight i:nth-child(2) { background-size: 210px 210px; opacity: .22 }
+@media (prefers-reduced-motion: no-preference) {
+@keyframes flA { from { background-position: 0 0 } to { background-position: 150px 300px } }
+@keyframes flB { from { background-position: 0 0 } to { background-position: -420px 210px } }
+.aq-floorlight i:nth-child(1) { animation: flA 26s linear infinite }
+.aq-floorlight i:nth-child(2) { animation: flB 34s linear infinite }
+}
+.aq-glint { position: absolute; inset: 0; pointer-events: none }
+.aq-glint i { position: absolute; top: -10%; bottom: -10%; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.38), rgba(255,255,255,0)); transform: skewX(-14deg) }
+.aq-glint i:nth-child(1) { left: 9%; width: 10px }
+.aq-glint i:nth-child(2) { left: 12%; width: 3px; opacity: .8 }
+</style>
+<style>
+.aq-tag { display: none !important }
+.aq-t1 img { width: clamp(88px, calc((100vw - 380px) * 0.16), 176px) !important }
+.aq-t1 .aq-ring { width: clamp(92px, calc((100vw - 380px) * 0.164), 182px) !important }
+.aq-t2 img { width: clamp(80px, calc((100vw - 380px) * 0.132), 148px) !important }
+.aq-t2 .aq-ring { width: clamp(84px, calc((100vw - 380px) * 0.136), 152px) !important }
+.aq-t3 > div { width: clamp(56px, calc((100vw - 380px) * 0.084), 92px) !important }
+.aq-t3 .aq-ring { width: clamp(58px, calc((100vw - 380px) * 0.086), 96px) !important }
+.aq-s1, .aq-s2, .aq-s3 { scale: .8 }
+</style>
+<style>
+#aq-ripplebg { background-image: url("assets/water-tex.jpg") }
+.aq-t1, .aq-t2, .aq-t3, .aq-s1, .aq-s2, .aq-s3 { transform: translate(calc(var(--px, 0) * 14px), calc(var(--py, 0) * 8px)) }
+.aq-par-far { transform: translate(calc(var(--px, 0) * 22px), calc(var(--py, 0) * 12px)) }
+.aq-par-mid, .aq-jelly { transform: translate(calc(var(--px, 0) * 18px), calc(var(--py, 0) * 10px)) }
+.aq-stone { transform: translate(calc(var(--px, 0) * 5px), calc(var(--py, 0) * 3px)) }
+</style>
+<style>
+@media (min-width: 761px) and (hover: hover) {
+.m-tankwrap { perspective: 1500px; perspective-origin: 50% 45% }
+.m-rim { transform: rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)); will-change: transform }
+}
+</style>
+<style id="soon">
+.soon-tag{font-style:normal;font-weight:400;font-size:11px;letter-spacing:1px;color:#6d8faa;background:rgba(18,58,92,.07);border-radius:999px;padding:2px 8px;margin-left:7px;vertical-align:1px;white-space:nowrap}
+a.aq-soon{cursor:default}
+a.aq-soon.nudge{animation:soonNudge .45s ease}
+@keyframes soonNudge{0%,100%{translate:0 0}20%{translate:-4px 0}40%{translate:4px 0}60%{translate:-3px 0}80%{translate:2px 0}}
+</style>
+<style id="m-onescreen">
+@media (max-width:760px){
+.m-root{height:100vh!important;height:100svh!important;min-height:0!important;overflow:hidden;display:flex!important;flex-direction:column;padding:14px 16px 14px!important;gap:10px!important}
+.m-nav,.m-hero,.m-legend{flex:none}
+.m-hero{gap:4px!important}
+.m-hero h1{font-size:clamp(24px,7.6vw,30px)!important}
+.m-hero p{font-size:14px!important}
+.m-tankwrap{flex:1 1 0!important;min-height:0!important;height:auto!important;display:flex!important}
+.m-rim{min-height:0!important;align-self:stretch}
+#aq-water{min-height:0!important;height:auto!important}
+.m-legend{gap:6px!important;margin:0!important}
+.m-legend > a{padding:6px 12px!important;font-size:12px!important;gap:7px!important}
+.m-legend > a > span:first-child{width:14px!important;height:14px!important}
+.m-legend .soon-tag{font-size:10px;padding:1px 6px;margin-left:4px}
+}
+@media (max-width:760px) and (max-height:600px){
+.m-hero p{display:none}
+.m-tankwrap{padding-top:50px!important}
+.aq-sit{top:-66px!important;width:44px!important;height:88px!important}.aq-sit img{width:44px!important;height:88px!important}.aq-sit .sit-pill{top:46px!important}
+.aq-t1 img,.aq-t2 img{width:76px!important}
+.aq-t3 > div{width:54px!important}
+}
+</style>
+<style id="m-onescreen-2">
+@media (max-width:760px) and (max-height:720px){
+.m-root{gap:8px!important;padding-top:12px!important}
+.m-hero h1{font-size:clamp(22px,7vw,27px)!important}
+.m-hero p{font-size:13px!important;letter-spacing:3px!important}
+.m-tankwrap{padding-top:50px!important}
+.aq-sit{top:-66px!important;width:44px!important;height:88px!important}.aq-sit img{width:44px!important;height:88px!important}.aq-sit .sit-pill{top:46px!important}
+.aq-t1 img,.aq-t2 img{width:78px!important}
+.aq-t3 > div{width:56px!important}
+}
+</style>
+<style id="aq-bub-css">
+#aq-bubbles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#aq-water{-webkit-user-select:none;user-select:none}#aq-water img{-webkit-user-drag:none}
+.aq-b{position:absolute;will-change:transform,opacity;opacity:0}
+.aq-b i{display:block;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95) 0 14%,rgba(255,255,255,.38) 26%,rgba(255,255,255,.08) 58%,rgba(255,255,255,.32) 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6),0 2px 5px rgba(30,90,150,.14)}
+.aq-b.rise{animation:bubRise var(--d) cubic-bezier(.35,.1,.6,1) forwards}
+.aq-b.rise i{animation:bubWob var(--w) ease-in-out infinite alternate}
+@keyframes bubRise{0%{opacity:0;transform:translate3d(0,0,0) scale(.6)}8%{opacity:.95;transform:translate3d(0,calc(var(--h)*-.06),0) scale(1)}80%{opacity:.85}100%{opacity:0;transform:translate3d(0,calc(var(--h)*-1),0) scale(1.08)}}
+@keyframes bubWob{from{transform:translateX(calc(var(--a)*-1))}to{transform:translateX(var(--a))}}
+.aq-b.still{opacity:.8}
+</style>
+</head>
+<body>
+
+<div class="m-root" style="width: 100%; height: 900px; box-sizing: border-box; background: #f9f8f5; background-image: linear-gradient(rgba(100,95,85,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(100,95,85,.045) 1px, transparent 1px); background-size: 32px 32px; font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; color: #123a5c; padding: 28px 56px 32px; display: flex; flex-direction: column; gap: 20px">
+
+<nav class="m-nav" style="display: flex; justify-content: space-between; align-items: center">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<span style="font-family: 'Jost', sans-serif; font-weight: 500; font-size: 24px; letter-spacing: 1.5px; color: #123a5c">xiaoyi</span>
+<span style="font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 4px; color: #123a5c">作品集</span>
+</div>
+<div style="display: flex; gap: 30px; font-size: 14px; align-items: center">
+
+<div class="ct-wrap" tabindex="0"><span class="ct-label">联系</span><div class="ct-pop" role="dialog" aria-label="联系方式">
+<div class="ct-row"><span>电话</span><a href="tel:13769582081">137 6958 2081</a><button class="cp" type="button" data-copy="13769582081">复制</button></div>
+<div class="ct-row"><span>邮箱</span><a href="mailto:2064716256@qq.com">2064716256@qq.com</a><button class="cp" type="button" data-copy="2064716256@qq.com">复制</button></div>
+</div></div>
+<a href="#" data-listmode class="lm-btn"><svg class="lm-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg><span>列表模式</span></a>
+</div>
+</nav>
+
+<div class="m-hero" style="display: flex; justify-content: space-between; align-items: flex-end">
+<h1 style="margin: 0; font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 500; font-size: 44px; letter-spacing: 3px; color: #123a5c">我是郑冰洋 <span style="font-weight: 300; color: #9bb3c4; margin: 0 6px">/</span> 小异</h1>
+<p style="margin: 0; font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif; font-weight: 500; font-size: 24px; letter-spacing: 6px; color: #123a5c; text-align: right">内容&amp;策划向</p>
+</div>
+
+<div class="m-tankwrap" style="flex-grow: 1; display: flex; justify-content: center; padding: 22px 110px 14px">
+<div class="m-rim" style="flex: 1; max-width: 1060px; display: flex; padding: 24px; border-radius: 40px; background: linear-gradient(180deg, #ffffff 0%, #fbfcfd 40%, #f1f5f8 100%); box-shadow: 0 0 0 1px rgba(200,212,222,.7), 0 -3px 0 #ffffff, 0 -4px 0 rgba(200,212,222,.45), 0 9px 0 #e2e9ef, 0 10px 0 #d3dde6, 0 44px 80px rgba(60,90,120,.14), 0 16px 28px rgba(60,90,120,.08), inset 0 3px 2px #ffffff, inset 0 12px 16px -10px rgba(150,180,205,.35), inset 0 -6px 12px rgba(130,165,195,.16), inset 5px 0 10px -6px rgba(150,180,205,.25), inset -5px 0 10px -6px rgba(150,180,205,.25)">
+<a href="about.html" aria-label="关于我" class="aq-sit aq-tile">
+<span class="sit-pill">关于我</span>
+<img src="assets/figure-sit.webp" alt="小异的黏土小人，坐在鱼缸边上" width="149" height="300">
+</a>
+
+
+<div class="aq-water" id="aq-water" style="flex-grow: 1; position: relative; border-radius: 20px; overflow: hidden; cursor: none; box-shadow: 0 0 0 1px rgba(160,195,220,.7), 0 -2px 0 rgba(255,255,255,.95), 0 2px 0 rgba(255,255,255,.95), 2px 0 0 rgba(255,255,255,.8), -2px 0 0 rgba(255,255,255,.8)">
+<div id="aq-ripplebg" aria-hidden="true"></div>
+<svg id="aq-geo" aria-hidden="true" viewBox="0 0 1328 560" width="100%" height="100%" preserveAspectRatio="none" style="position: absolute; inset: 0; pointer-events: none">
+<defs>
+<linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a6d6fa"></stop><stop offset=".55" stop-color="#88c4f2"></stop><stop offset="1" stop-color="#6aafe9"></stop></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fbdee"></stop><stop offset="1" stop-color="#b5dcfa"></stop></linearGradient>
+<linearGradient id="lw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5ea8e6"></stop><stop offset="1" stop-color="#8ac5f2"></stop></linearGradient>
+<linearGradient id="rw" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#5ea8e6"></stop><stop offset="1" stop-color="#8ac5f2"></stop></linearGradient>
+<linearGradient id="sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4f2fd"></stop><stop offset="1" stop-color="#c3e2fa"></stop></linearGradient>
+</defs>
+<rect id="g-back" x="106" y="0" width="1116" height="406" fill="none"></rect>
+<polygon id="g-floor" points="106,406 1222,406 1328,560 0,560" fill="url(#fl)" opacity=".82"></polygon>
+<polygon id="g-lw" points="0,0 106,0 106,406 0,560" fill="url(#lw)" opacity=".75"></polygon>
+<polygon id="g-rw" points="1328,0 1222,0 1222,406 1328,560" fill="url(#rw)" opacity=".75"></polygon>
+<g id="g-grid" stroke="#ffffff" stroke-opacity=".28" stroke-width="1">
+<line x1="101" y1="415" x2="1227" y2="415"></line>
+<line x1="90" y1="430" x2="1238" y2="430"></line>
+<line x1="76" y1="449" x2="1252" y2="449"></line>
+<line x1="60" y1="473" x2="1268" y2="473"></line>
+<line x1="42" y1="499" x2="1286" y2="499"></line>
+<line x1="22" y1="528" x2="1306" y2="528"></line>
+<line x1="199" y1="406" x2="111" y2="560"></line>
+<line x1="292" y1="406" x2="221" y2="560"></line>
+<line x1="385" y1="406" x2="332" y2="560"></line>
+<line x1="478" y1="406" x2="443" y2="560"></line>
+<line x1="571" y1="406" x2="553" y2="560"></line>
+<line x1="664" y1="406" x2="664" y2="560"></line>
+<line x1="757" y1="406" x2="775" y2="560"></line>
+<line x1="850" y1="406" x2="885" y2="560"></line>
+<line x1="943" y1="406" x2="996" y2="560"></line>
+<line x1="1036" y1="406" x2="1107" y2="560"></line>
+<line x1="1129" y1="406" x2="1217" y2="560"></line>
+<line x1="106" y1="406" x2="1222" y2="406"></line>
+</g>
+<g id="g-edges" stroke="#ffffff" stroke-opacity=".5" stroke-width="1"><line x1="106" y1="0" x2="106" y2="406"></line><line x1="1222" y1="0" x2="1222" y2="406"></line></g>
+<g fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round">
+<path d="M240 430 q40 -14 80 0 t80 0"></path><path d="M520 470 q50 -16 100 0 t100 0"></path><path d="M880 420 q36 -12 72 0 t72 0"></path><path d="M300 520 q60 -18 120 0 t120 0"></path><path d="M820 520 q60 -18 120 0 t120 0"></path><path d="M640 410 q30 -10 60 0"></path>
+</g>
+</svg>
+<div id="aq-bubbles" class="aq-par-mid" aria-hidden="true"></div>
+<div class="aq-floorlight" aria-hidden="true"><i></i><i></i></div>
+<div id="aq-rays" style="position: absolute; inset: -40px; transition: transform .8s ease-out; background: repeating-linear-gradient(100deg, rgba(255,255,255,0) 0px, rgba(255,255,255,.10) 40px, rgba(255,255,255,0) 100px, rgba(255,255,255,0) 220px); -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.3) 80%); mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.3) 80%)"></div>
+
+
+
+
+<svg aria-hidden="true" class="aq-weed" viewBox="0 0 60 140" width="51" height="120" style="position: absolute; left: 8.5%; top: 58%; transform: scaleX(1); pointer-events: none" fill="none" stroke="#ffffff" stroke-linecap="round">
+<path d="M22 140 C 16 110 30 92 22 66 C 16 46 26 30 22 8" stroke-opacity=".5" stroke-width="3"></path>
+<path d="M30 140 C 36 116 26 98 34 76 C 40 58 32 44 38 26" stroke-opacity=".38" stroke-width="2.5"></path>
+<path d="M14 140 C 10 124 18 112 12 96" stroke-opacity=".3" stroke-width="2"></path>
+</svg>
+<svg aria-hidden="true" class="aq-weed2" viewBox="0 0 60 140" width="56" height="130" style="position: absolute; left: 87%; top: 56%; transform: scaleX(-1); pointer-events: none" fill="none" stroke="#ffffff" stroke-linecap="round">
+<path d="M22 140 C 16 110 30 92 22 66 C 16 46 26 30 22 8" stroke-opacity=".5" stroke-width="3"></path>
+<path d="M30 140 C 36 116 26 98 34 76 C 40 58 32 44 38 26" stroke-opacity=".38" stroke-width="2.5"></path>
+<path d="M14 140 C 10 124 18 112 12 96" stroke-opacity=".3" stroke-width="2"></path>
+</svg>
+<div class="aq-stone" style="position: absolute; left: 7%; top: 86%; width: 34px; height: 16px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, rgba(255,255,255,.95), rgba(214,233,248,.85) 60%, rgba(180,212,240,.8)); box-shadow: 0 4px 6px rgba(25,85,150,.18); pointer-events: none"></div>
+<div class="aq-stone" style="position: absolute; left: 10%; top: 88.5%; width: 22px; height: 11px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, rgba(255,255,255,.95), rgba(214,233,248,.85) 60%, rgba(180,212,240,.8)); box-shadow: 0 4px 6px rgba(25,85,150,.18); pointer-events: none"></div>
+<div class="aq-stone" style="position: absolute; left: 5.5%; top: 91%; width: 16px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, rgba(255,255,255,.95), rgba(214,233,248,.85) 60%, rgba(180,212,240,.8)); box-shadow: 0 4px 6px rgba(25,85,150,.18); pointer-events: none"></div>
+<div class="aq-stone" style="position: absolute; left: 88%; top: 85%; width: 30px; height: 14px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, rgba(255,255,255,.95), rgba(214,233,248,.85) 60%, rgba(180,212,240,.8)); box-shadow: 0 4px 6px rgba(25,85,150,.18); pointer-events: none"></div>
+<div class="aq-stone" style="position: absolute; left: 92.5%; top: 87%; width: 20px; height: 10px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, rgba(255,255,255,.95), rgba(214,233,248,.85) 60%, rgba(180,212,240,.8)); box-shadow: 0 4px 6px rgba(25,85,150,.18); pointer-events: none"></div>
+<div class="aq-stone" style="position: absolute; left: 50%; top: 73%; width: 18px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, rgba(255,255,255,.95), rgba(214,233,248,.85) 60%, rgba(180,212,240,.8)); box-shadow: 0 4px 6px rgba(25,85,150,.18); pointer-events: none"></div>
+<div class="aq-stone" style="position: absolute; left: 52%; top: 74.5%; width: 12px; height: 6px; border-radius: 50%; background: radial-gradient(ellipse at 35% 30%, rgba(255,255,255,.95), rgba(214,233,248,.85) 60%, rgba(180,212,240,.8)); box-shadow: 0 4px 6px rgba(25,85,150,.18); pointer-events: none"></div>
+<svg aria-hidden="true" class="aq-jelly" viewBox="0 0 40 64" width="38" height="61" style="position: absolute; left: 34%; top: 7%; opacity: .8; pointer-events: none">
+<path d="M4 22 C4 8 36 8 36 22 C30 20 26 24 20 22 C14 24 10 20 4 22 Z" fill="rgba(255,255,255,.55)" stroke="#ffffff" stroke-opacity=".8" stroke-width="1"></path>
+<g fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="1.2" stroke-linecap="round">
+<path d="M10 23 C 8 34 13 42 10 56"></path><path d="M17 24 C 15 36 20 46 17 62"></path><path d="M24 24 C 26 36 21 46 25 60"></path><path d="M31 23 C 33 33 28 41 31 52"></path>
+</g></svg>
+<div class="aq-par-far" style="position: absolute; inset: 0; pointer-events: none">
+<div id="aq-school-wrap" class="aq-school" style="position: absolute; inset: 0; pointer-events: none; transition: transform 1s ease-out">
+<svg aria-hidden="true" viewBox="-8 -1 36 14" width="30" height="11.7" style="position: absolute; left: 58%; top: 20%; opacity: 0.75; transform: scaleX(-1) rotate(-4deg); pointer-events: none" fill="#ffffff"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+<svg aria-hidden="true" viewBox="-8 -1 36 14" width="24" height="9.3" style="position: absolute; left: 61%; top: 17%; opacity: 0.7; transform: scaleX(-1) rotate(-6deg); pointer-events: none" fill="#ffffff"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+<svg aria-hidden="true" viewBox="-8 -1 36 14" width="26" height="10.1" style="position: absolute; left: 62.5%; top: 23%; opacity: 0.7; transform: scaleX(-1) rotate(-3deg); pointer-events: none" fill="#ffffff"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+<svg aria-hidden="true" viewBox="-8 -1 36 14" width="20" height="7.8" style="position: absolute; left: 65%; top: 19.5%; opacity: 0.6; transform: scaleX(-1) rotate(-5deg); pointer-events: none" fill="#ffffff"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+<svg aria-hidden="true" viewBox="-8 -1 36 14" width="22" height="8.6" style="position: absolute; left: 66%; top: 25%; opacity: 0.6; transform: scaleX(-1) rotate(-2deg); pointer-events: none" fill="#ffffff"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+<svg aria-hidden="true" viewBox="-8 -1 36 14" width="18" height="7.0" style="position: absolute; left: 68.5%; top: 21.5%; opacity: 0.5; transform: scaleX(-1) rotate(-4deg); pointer-events: none" fill="#ffffff"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+</div>
+</div>
+<div class="aq-par-mid" style="position: absolute; inset: 0; pointer-events: none">
+<svg aria-hidden="true" class="aq-fishA" viewBox="-8 -1 36 14" width="36" height="14.0" style="position: absolute; left: 29%; top: 21%; opacity: 0.35; transform: scaleX(1) rotate(4deg); pointer-events: none" fill="#5f9fd6"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+<svg aria-hidden="true" class="aq-fishB" viewBox="-8 -1 36 14" width="26" height="10.1" style="position: absolute; left: 86%; top: 62%; opacity: 0.3; transform: scaleX(-1) rotate(0deg); pointer-events: none" fill="#5f9fd6"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+<svg aria-hidden="true" class="aq-fishA" viewBox="-8 -1 36 14" width="18" height="7.0" style="position: absolute; left: 40%; top: 44%; opacity: 0.55; transform: scaleX(1) rotate(-8deg); pointer-events: none" fill="#ffffff"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z"></path></svg>
+</div>
+<div class="aq-s3" style="position: absolute; left: 46.5%; top: 75%; width: clamp(50px, calc((100vw - 380px) * 0.075), 80px); height: 14px; opacity: .7; border-radius: 50%; background: radial-gradient(closest-side, rgba(25,85,150,.26), rgba(25,85,150,0)); filter: blur(4px)"></div>
+<a href="#" class="aq-t3 aq-tile aq-soon" aria-disabled="true" title="待开发，敬请期待" style="position: absolute; left: 45%; top: 9%; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span class="aq-ring" style="left: 50%; top: 38%; width: clamp(72px, calc((100vw - 380px) * 0.108), 120px); aspect-ratio: 1 / 1; translate: -50% -50%"></span>
+<div style="position: relative; width: clamp(70px, calc((100vw - 380px) * 0.105), 115px)">
+<img src="assets/tile-blank.png" alt="其他展品" style="animation-delay: 1.15s; width: 100%; height: auto; display: block; filter: drop-shadow(0 14px 16px rgba(20,90,160,.14)) blur(.4px); opacity: .85">
+<svg aria-hidden="true" viewBox="0 0 64 64" width="34%" height="34%" style="position: absolute; left: 31%; top: 30%; transform: rotate(-7deg)" fill="#8cc0ea"><circle cx="14" cy="32" r="5"></circle><circle cx="32" cy="32" r="5"></circle><circle cx="50" cy="32" r="5"></circle></svg>
+</div>
+<span style="background: rgba(255,255,255,.7); backdrop-filter: blur(6px); border-radius: 999px; padding: 5px 14px; font-size: 13px; font-weight: 500; color: #123a5c">其他<em class="soon-tag">待开发</em></span>
+</a>
+<div class="aq-s2" style="position: absolute; left: 70%; top: 82%; width: clamp(90px, calc((100vw - 380px) * 0.15), 160px); height: 22px; border-radius: 50%; background: radial-gradient(closest-side, rgba(25,85,150,.32), rgba(25,85,150,0)); filter: blur(4px)"></div>
+<a href="drama-game.html" class="aq-t2 aq-tile" style="position: absolute; left: 69%; top: 31%; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<span class="aq-ring" style="left: 50%; top: 40%; width: clamp(104px, calc((100vw - 380px) * 0.17), 190px); aspect-ratio: 1 / 1; translate: -50% -50%"></span>
+<img src="assets/tile-star.png" alt="影游项目展品" style="animation-delay: 1.05s; width: clamp(100px, calc((100vw - 380px) * 0.165), 185px); height: auto; display: block; filter: drop-shadow(0 18px 22px rgba(20,90,160,.2))">
+<span style="background: rgba(255,255,255,.7); backdrop-filter: blur(6px); border-radius: 999px; padding: 5px 14px; font-size: 13px; font-weight: 500; color: #123a5c">影游项目</span>
+</a>
+<div class="aq-s1" style="position: absolute; left: 12%; top: 92%; width: clamp(100px, calc((100vw - 380px) * 0.18), 200px); height: 22px; border-radius: 50%; background: radial-gradient(closest-side, rgba(25,85,150,.32), rgba(25,85,150,0)); filter: blur(4px)"></div>
+<a href="finance.html" class="aq-t1 aq-tile" style="position: absolute; left: 11%; top: 33%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+<span class="aq-ring" style="left: 50%; top: 40%; width: clamp(114px, calc((100vw - 380px) * 0.205), 226px); aspect-ratio: 1 / 1; translate: -50% -50%"></span>
+<img src="assets/tile-finance.png" alt="财经商业内容展品" style="animation-delay: .95s; width: clamp(110px, calc((100vw - 380px) * 0.2), 220px); height: auto; display: block; filter: drop-shadow(0 18px 22px rgba(20,90,160,.2))">
+<span style="background: rgba(255,255,255,.7); backdrop-filter: blur(6px); border-radius: 999px; padding: 5px 14px; font-size: 13px; font-weight: 500; color: #123a5c">财经商业内容</span>
+</a>
+
+<div style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(120deg, rgba(255,255,255,.10) 0%, rgba(255,255,255,0) 18%)"></div>
+<div class="aq-glint" aria-hidden="true"><i></i><i></i></div>
+
+<div class="aq-cfish" id="aq-cfish" aria-hidden="true"><span class="flip"><svg class="fa" viewBox="-8 -1 36 14" width="58" height="22.6"><path d="M0 6 C6 0 18 -0.5 26 5 C27.5 6 27.5 6 26 7 C18 12.5 6 12 0 6 Z M1 6 L-7 0.5 L-5 6 L-7 11.5 Z" fill="#ffffff" stroke="#5f9fd6" stroke-opacity=".55" stroke-width=".8"></path><circle cx="20.5" cy="5.3" r="1" fill="#2c5f8a"></circle></svg></span></div>
+<div style="position: absolute; inset: 0; pointer-events: none; border-radius: 20px; box-shadow: inset 0 10px 18px rgba(20,80,140,.28), inset 0 -6px 14px rgba(255,255,255,.35), inset 8px 0 14px rgba(20,80,140,.12), inset -8px 0 14px rgba(20,80,140,.12)"></div>
+
+
+</div>
+
+</div>
+</div>
+<div class="m-legend" style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap">
+<a href="about.html" style="display: flex; align-items: center; gap: 10px; background: #ffffff; border: 1px solid #c3d6e3; border-radius: 999px; padding: 10px 20px; font-size: 14px">
+<span style="display: block; width: 18px; height: 18px; border-radius: 5px; background: linear-gradient(145deg,#ffffff,#d6e7f6); box-shadow: 0 2px 0 #b7d3ec, 0 0 0 1px #c3d6e3"></span>
+<span><b style="font-weight: 700; color: #123a5c">01</b>　关于我</span>
+</a>
+<a href="finance.html" style="display: flex; align-items: center; gap: 10px; background: #ffffff; border: 1px solid #c3d6e3; border-radius: 999px; padding: 10px 20px; font-size: 14px">
+<span style="display: block; width: 18px; height: 18px; border-radius: 5px; background: linear-gradient(145deg,#ffffff,#d6e7f6); box-shadow: 0 2px 0 #b7d3ec, 0 0 0 1px #c3d6e3"></span>
+<span><b style="font-weight: 700; color: #123a5c">02</b>　财经商业内容</span>
+</a>
+<a href="drama-game.html" style="display: flex; align-items: center; gap: 10px; background: #ffffff; border: 1px solid #c3d6e3; border-radius: 999px; padding: 10px 20px; font-size: 14px">
+<span style="display: block; width: 18px; height: 18px; border-radius: 5px; background: linear-gradient(145deg,#ffffff,#d6e7f6); box-shadow: 0 2px 0 #b7d3ec, 0 0 0 1px #c3d6e3"></span>
+<span><b style="font-weight: 700; color: #123a5c">03</b>　影游项目</span>
+</a>
+<a href="#" class="aq-soon" aria-disabled="true" title="待开发，敬请期待" style="display: flex; align-items: center; gap: 10px; background: #ffffff; border: 1px solid #c3d6e3; border-radius: 999px; padding: 10px 20px; font-size: 14px">
+<span style="display: block; width: 18px; height: 18px; border-radius: 5px; background: linear-gradient(145deg,#ffffff,#d6e7f6); box-shadow: 0 2px 0 #b7d3ec, 0 0 0 1px #c3d6e3"></span>
+<span><b style="font-weight: 700; color: #123a5c">04</b>　其他</span><em class="soon-tag">待开发</em>
+</a>
+</div>
+</div>
+
+<script>
+(function(){
+var w=document.getElementById('aq-water'), rays=document.getElementById('aq-rays'), sch=document.getElementById('aq-school-wrap'); if(!w) return;
+var raf=0, mx=0, my=0;
+function apply(){ raf=0; rays.style.transform='translateX('+(mx*-26).toFixed(1)+'px)';
+ var dx=mx-0.26, dy=my+0.58, d=Math.hypot(dx,dy)||1, sx=0, sy=0; if(d<0.5){var f=(0.5-d)/0.5*46; sx=-dx/d*f; sy=-dy/d*f;}
+ sch.style.transform='translate('+sx.toFixed(1)+'px,'+sy.toFixed(1)+'px)'; }
+w.addEventListener('mousemove',function(e){var r=w.getBoundingClientRect(); mx=(e.clientX-r.left)/r.width*2-1; my=(e.clientY-r.top)/r.height*2-1; if(!raf) raf=requestAnimationFrame(apply);});
+w.addEventListener('mouseleave',function(){mx=0;my=0;apply();});
+w.addEventListener('click',function(e){var r=w.getBoundingClientRect(); var s=document.createElement('span'); s.className='aq-ripple'; s.style.left=(e.clientX-r.left)+'px'; s.style.top=(e.clientY-r.top)+'px'; var bev=w.querySelector('[style*="inset 0 10px 18px"]'); w.insertBefore(s,bev); setTimeout(function(){s.remove();},1000);});
+})();
+</script>
+<script>
+document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var t=b.getAttribute('data-copy');
+function done(){b.textContent='已复制';b.classList.add('ok');setTimeout(function(){b.textContent='复制';b.classList.remove('ok')},1500)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else{fb()}
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(a)}
+})});
+</script>
+<script>
+(function(){var w=document.getElementById('aq-water'),f=document.getElementById('aq-cfish');if(!w||!f)return;var sv=f.querySelector('.flip');
+var tx=0,ty=0,x=0,y=0,dir=-1,run=0,last=0;
+function step(){x+=(tx-x)*.2;y+=(ty-y)*.2;var vx=tx-x;if(Math.abs(vx)>2){var nd=vx>0?1:-1;if(nd!==dir){dir=nd;}}
+var tilt=Math.max(-20,Math.min(20,(ty-y)*.6))*(dir>0?1:-1);
+f.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px) rotate('+tilt.toFixed(1)+'deg)';sv.style.transform='scaleX('+(dir>0?1:-1)+')';
+if(Math.abs(tx-x)>.3||Math.abs(ty-y)>.3){run=requestAnimationFrame(step)}else{run=0}}
+w.addEventListener('mousemove',function(e){var r=w.getBoundingClientRect();tx=e.clientX-r.left;ty=e.clientY-r.top;if(!f.classList.contains('on')){x=tx;y=ty;f.classList.add('on')}if(!run)run=requestAnimationFrame(step)});
+w.addEventListener('mouseleave',function(){f.classList.remove('on')});})();
+</script>
+<script>
+(function(){
+var w=document.getElementById('aq-water'); if(!w) return;
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// 划水涟漪
+var lx=-99,ly=-99,lt=0;
+w.addEventListener('mousemove',function(e){ if(reduce) return; var now=performance.now(), r=w.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+ if(now-lt<140 || Math.hypot(x-lx,y-ly)<28) return; lt=now; lx=x; ly=y;
+ var s=document.createElement('span'); s.className='aq-ripple soft'; s.style.left=x+'px'; s.style.top=y+'px';
+ var bev=w.querySelector('[style*="inset 0 10px 18px"]'); w.insertBefore(s,bev); setTimeout(function(){s.remove();},1300); });
+// 潜入转场
+function dive(e,href){ if(reduce) { location.href=href; return; }
+ e.preventDefault(); var d=document.createElement('div'); d.className='aq-dive';
+ d.style.setProperty('--x',e.clientX+'px'); d.style.setProperty('--y',e.clientY+'px');
+ for(var i=0;i<9;i++){ var b=document.createElement('b'); var z=6+Math.random()*16; b.style.width=b.style.height=z+'px'; b.style.left=(Math.random()*100)+'%'; b.style.animationDelay=(Math.random()*.25)+'s'; d.appendChild(b); }
+ document.body.appendChild(d); requestAnimationFrame(function(){ requestAnimationFrame(function(){ d.classList.add('go'); }); });
+ try{sessionStorage.setItem('aqDive','1');}catch(err){}
+ setTimeout(function(){ location.href=href; },540); }
+document.querySelectorAll('.m-root a.aq-tile[href$=".html"]').forEach(function(a){
+ a.addEventListener('click',function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||a.target==='_blank') return; dive(e,a.getAttribute('href')); });
+});
+window.addEventListener('pageshow',function(){ document.querySelectorAll('.aq-dive').forEach(function(d){d.remove();}); });
+})();
+</script>
+<script src="assets/js/jquery.slim.min.js"></script>
+<script src="assets/js/jquery.ripples-min.js"></script>
+<script>
+(function(){
+var w=document.getElementById('aq-water'), bg=document.getElementById('aq-ripplebg');
+if(!w||!bg||!window.jQuery||!jQuery.fn.ripples) return;
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+try{
+  var $b=jQuery(bg); $b.ripples({resolution:384, dropRadius:16, perturbance:0.03, interactive:false});
+ w.classList.add('has-wgl');
+ var lt=0;
+ w.addEventListener('mousemove',function(e){var now=performance.now(); if(now-lt<70) return; lt=now; var r=w.getBoundingClientRect(); $b.ripples('drop', e.clientX-r.left, e.clientY-r.top, 14, 0.022);});
+ w.addEventListener('click',function(e){var r=w.getBoundingClientRect(); $b.ripples('drop', e.clientX-r.left, e.clientY-r.top, 22, 0.08);});
+ setInterval(function(){ if(document.hidden) return; var r=w.getBoundingClientRect(); $b.ripples('drop', Math.random()*r.width, Math.random()*r.height*0.7, 8+Math.random()*8, 0.01+Math.random()*0.012); }, 2600);
+ window.addEventListener('resize',function(){ $b.ripples('updateSize'); });
+}catch(err){ console.warn('ripples off', err); }
+})();
+</script>
+<style>.has-wgl .aq-ripple.soft { display: none }</style>
+<script>
+(function(){var w=document.getElementById('aq-water'); if(!w) return;
+if(!(window.matchMedia&&window.matchMedia('(min-width: 761px) and (hover: hover)').matches)) return;
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+var $=function(id){return document.getElementById(id)}, back=$('g-back'), fl=$('g-floor'), lw=$('g-lw'), rw=$('g-rw'), grid=$('g-grid'), edges=$('g-edges'), floorlight=w.querySelector('.aq-floorlight');
+var gl=grid?[].slice.call(grid.querySelectorAll('line')):[], hy=[415,430,449,473,499,528], vx=[];
+gl.forEach(function(l){ var x1=+l.getAttribute('x1'),y1=+l.getAttribute('y1'),x2=+l.getAttribute('x2'),y2=+l.getAttribute('y2'); l._o=[x1,y1,x2,y2]; });
+var tx=0,ty=0,x=0,y=0,run=false, DX=30, DY=18, rim=document.querySelector('.m-rim');
+function apply(){ var dx=x*DX, dy=y*DY, L=106+dx, R=1222+dx, B=406+dy;
+ back.setAttribute('x',L); back.setAttribute('height',Math.max(0,B));
+ fl.setAttribute('points',L+','+B+' '+R+','+B+' 1328,560 0,560');
+ lw.setAttribute('points','0,0 '+L+',0 '+L+','+B+' 0,560');
+ rw.setAttribute('points','1328,0 '+R+',0 '+R+','+B+' 1328,560');
+ edges.children[0].setAttribute('x1',L); edges.children[0].setAttribute('x2',L); edges.children[0].setAttribute('y2',B);
+ edges.children[1].setAttribute('x1',R); edges.children[1].setAttribute('x2',R); edges.children[1].setAttribute('y2',B);
+ gl.forEach(function(l){ var o=l._o;
+  if(o[1]===o[3]){ var t=(o[1]-406)/154, yy=B+t*(560-B); l.setAttribute('y1',yy); l.setAttribute('y2',yy); l.setAttribute('x1',L+(0-L)*t); l.setAttribute('x2',R+(1328-R)*t); }
+  else { var tb=(o[0]-106)/1116; l.setAttribute('x1',L+tb*(R-L)); l.setAttribute('y1',B); }
+ });
+ if(floorlight){ var top=(B/560*100), lp=(L/1328*100), rp=(R/1328*100); floorlight.style.height=(100-top)+'%'; floorlight.style.clipPath='polygon('+lp+'% 0, '+rp+'% 0, 100% 100%, 0 100%)'; }
+ w.style.setProperty('--px',x.toFixed(3)); w.style.setProperty('--py',y.toFixed(3));
+ if(rim){ rim.style.setProperty('--ry',(-x*2.8).toFixed(3)+'deg'); rim.style.setProperty('--rx',(y*1.9).toFixed(3)+'deg'); } }
+function step(){ x+=(tx-x)*.035; y+=(ty-y)*.035; apply(); if(Math.abs(tx-x)>.001||Math.abs(ty-y)>.001) requestAnimationFrame(step); else run=false; }
+function kick(){ if(!run){run=true;requestAnimationFrame(step);} }
+document.addEventListener('mousemove',function(e){ var r=w.getBoundingClientRect(); tx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width*.9))); ty=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/(r.height*1.0))); kick(); });
+document.documentElement.addEventListener('mouseleave',function(){tx=0;ty=0;kick();});
+})();
+</script>
+<script id="soon-js">
+document.querySelectorAll('a.aq-soon').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();a.classList.remove('nudge');void a.offsetWidth;a.classList.add('nudge');});});
+</script>
+<script src="assets/js/listmode.js" defer></script>
+<script id="aq-bub-js">
+(function(){
+var box=document.getElementById('aq-bubbles'),w=document.getElementById('aq-water');if(!box||!w)return;
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, small=matchMedia('(max-width:760px)').matches;
+function rnd(a,b){return a+Math.random()*(b-a)}
+function make(x,y,sz){var b=document.createElement('span');b.className='aq-b';b.innerHTML='<i></i>';b.style.width=b.style.height=sz+'px';b.style.left=(x-sz/2)+'px';b.style.top=(y-sz/2)+'px';box.appendChild(b);return b}
+function rise(x,y,sz){var b=make(x,y,sz);var h=y-rnd(10,40);var d=h/(rnd(32,55)-sz*1.4)*1000;d=Math.max(4500,Math.min(12000,d));
+ b.style.setProperty('--h',h+'px');b.style.setProperty('--d',d+'ms');b.style.setProperty('--w',rnd(900,1700)+'ms');b.style.setProperty('--a',rnd(2,6)+'px');
+ b.classList.add('rise');setTimeout(function(){b.remove()},d+100)}
+if(reduce){var r=w.getBoundingClientRect();for(var k=0;k<7;k++){make(rnd(.08,.92)*r.width,rnd(.2,.8)*r.height,rnd(4,10)).classList.add('still')}return}
+function spawn(){if(!document.hidden){var r=w.getBoundingClientRect();if(r.width>0){var n=Math.random()<.25?(2+Math.floor(Math.random()*2)):1,x=rnd(.06,.94)*r.width,y=rnd(.84,.96)*r.height;
+ for(var i=0;i<n;i++)(function(i){setTimeout(function(){rise(x+rnd(-6,6),y,rnd(4,11)*(i?0.75:1))},i*rnd(180,380))})(i)}}
+ setTimeout(spawn,small?rnd(1600,3000):rnd(800,1700))}
+spawn();
+w.addEventListener('click',function(e){var r=w.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;var n=small?4:6+Math.floor(Math.random()*3);
+ for(var i=0;i<n;i++)(function(i){setTimeout(function(){rise(x+rnd(-14,14),y+rnd(-6,10),rnd(3,8))},i*rnd(40,90))})(i)});
+})();
+</script>
+</body>
+</html>
